@@ -38,17 +38,17 @@
     loop: "{{ ec2_output.results }}"
     when: action == "create"
 
-  - name: delete r53 records
-    amazon.aws.route53:
-      state: absent
-      zone: "{{ domain_name }}"
-      record: "{{ item }}.{{ domain_name }}"
-      type: A
-      ttl: 1
-    loop: "{{ instances }}"
-    when: action == "delete"
+  # - name: delete r53 records
+  #   amazon.aws.route53:
+  #     state: absent
+  #     zone: "{{ domain_name }}"
+  #     record: "{{ item }}.{{ domain_name }}"
+  #     type: A
+  #     ttl: 1
+  #   loop: "{{ instances }}"
+  #   when: action == "delete"
 
-  - name: delete ec2-instances
+  - name: delete ec2 instances
     amazon.aws.ec2_instance:
       state: absent
       name: "roboshop-{{ item }}"
@@ -56,7 +56,6 @@
       wait: false
     loop: "{{ instances }}"
     when: action == "delete"
-
 
 
  
