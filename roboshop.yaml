@@ -21,9 +21,9 @@
     when: action == "create"
     register: ec2_output
 
-  - name: print the output
-    debug:
-      msg: "{{ ec2_output }}"
+  # - name: print the output
+  #   debug:
+  #     msg: "{{ ec2_output }}"
   
 
   - name: create r53 records
