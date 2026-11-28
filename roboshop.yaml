@@ -17,8 +17,6 @@
       - roboshop-common
       - "roboshop-{{ item }}"
       region: us-east-1
-      
-
     loop: "{{ instances }}"
     when: action == "create"
     register: ec2_output
@@ -26,3 +24,17 @@
   - name: print the output
     debug:
       msg: "{{ ec2_output }}"
+  
+
+  - name: create r53 records
+    amazon.aws.route53:
+      state: present
+      zone: "{{ domain_name }}"
+      type: A
+      ttl: 1
+      record: "{{ item.item }}.{{ domain_name}}"
+      value: "{{ item.instances[0].private_ip_address }}"
+      overwite: "true"
+    loop: "{{ ec2_output.results }}"
+    when: action == "create"
+

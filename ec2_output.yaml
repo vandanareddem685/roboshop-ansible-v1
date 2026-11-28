@@ -3,22 +3,22 @@ results:
       changed: true
       failed: false
       instance_ids:
-      - i-068c001475c1243db
+      - i-08b56aa3e42b08748
       instances:
       - ami_launch_index: 0
         architecture: x86_64
         block_device_mappings:
         - device_name: /dev/sda1
           ebs:
-            attach_time: '2026-11-28T12:21:47+00:00'
+            attach_time: '2026-11-28T13:55:11+00:00'
             delete_on_termination: true
             ebs_card_index: 0
             status: attached
-            volume_id: vol-08b1e2591ac206a98
+            volume_id: vol-089769899e17a9129
         boot_mode: uefi-preferred
         capacity_reservation_specification:
           capacity_reservation_preference: open
-        client_token: 9badb3bc384a4a5dabc5358ea42bcf95
+        client_token: 11eb03d9f2c04d7c928800b8875bf60f
         cpu_options:
           core_count: 1
           threads_per_core: 2
@@ -31,9 +31,9 @@ results:
           configured: false
         hypervisor: xen
         image_id: ami-0055977a6e828a4f4
-        instance_id: i-068c001475c1243db
+        instance_id: i-08b56aa3e42b08748
         instance_type: t3.micro
-        launch_time: '2026-11-28T12:21:46+00:00'
+        launch_time: '2026-11-28T13:55:10+00:00'
         maintenance_options:
           auto_recovery: default
           reboot_migration: default
@@ -49,11 +49,11 @@ results:
         network_interfaces:
         - association:
             ip_owner_id: amazon
-            public_dns_name: ec2-52-55-221-212.compute-1.amazonaws.com
-            public_ip: 52.55.221.212
+            public_dns_name: ec2-98-82-167-73.compute-1.amazonaws.com
+            public_ip: 98.82.167.73
           attachment:
-            attach_time: '2026-11-28T12:21:46+00:00'
-            attachment_id: eni-attach-0acec6553b8f1a940
+            attach_time: '2026-11-28T13:55:10+00:00'
+            attachment_id: eni-attach-02e229933d93d42ee
             delete_on_termination: true
             device_index: 0
             network_card_index: 0
@@ -66,21 +66,21 @@ results:
             group_name: roboshop-common
           interface_type: interface
           ipv6_addresses: []
-          mac_address: 0e:ff:e5:57:5a:95
-          network_interface_id: eni-00d4d32bff19edfed
+          mac_address: 0e:ff:e6:68:43:37
+          network_interface_id: eni-0c74a47091e975172
           operator:
             managed: false
           owner_id: '266735826684'
-          private_dns_name: ip-172-31-36-36.ec2.internal
-          private_ip_address: 172.31.36.36
+          private_dns_name: ip-172-31-40-129.ec2.internal
+          private_ip_address: 172.31.40.129
           private_ip_addresses:
           - association:
               ip_owner_id: amazon
-              public_dns_name: ec2-52-55-221-212.compute-1.amazonaws.com
-              public_ip: 52.55.221.212
+              public_dns_name: ec2-98-82-167-73.compute-1.amazonaws.com
+              public_ip: 98.82.167.73
             primary: true
-            private_dns_name: ip-172-31-36-36.ec2.internal
-            private_ip_address: 172.31.36.36
+            private_dns_name: ip-172-31-40-129.ec2.internal
+            private_ip_address: 172.31.40.129
           source_dest_check: true
           status: in-use
           subnet_id: subnet-0c1250daf9bf40538
@@ -96,15 +96,15 @@ results:
           group_name: ''
           tenancy: default
         platform_details: Red Hat Enterprise Linux
-        private_dns_name: ip-172-31-36-36.ec2.internal
+        private_dns_name: ip-172-31-40-129.ec2.internal
         private_dns_name_options:
           enable_resource_name_dns_a_record: false
           enable_resource_name_dns_aaaa_record: false
           hostname_type: ip-name
-        private_ip_address: 172.31.36.36
+        private_ip_address: 172.31.40.129
         product_codes: []
-        public_dns_name: ec2-52-55-221-212.compute-1.amazonaws.com
-        public_ip_address: 52.55.221.212
+        public_dns_name: ec2-98-82-167-73.compute-1.amazonaws.com
+        public_ip_address: 98.82.167.73
         root_device_name: /dev/sda1
         root_device_type: ebs
         secondary_interfaces: []
@@ -122,7 +122,7 @@ results:
         tags:
           Name: roboshop- mongodb
         usage_operation: RunInstances:0010
-        usage_operation_update_time: '2026-11-28T12:21:46+00:00'
+        usage_operation_update_time: '2026-11-28T13:55:10+00:00'
         virtualization_type: hvm
         vpc_id: vpc-0686abb94a6a9bec1
       invocation:
@@ -186,7 +186,7 @@ results:
       item: mongodb
       spec:
         BlockDeviceMappings: []
-        ClientToken: 9badb3bc384a4a5dabc5358ea42bcf95
+        ClientToken: 11eb03d9f2c04d7c928800b8875bf60f
         ImageId: ami-0055977a6e828a4f4
         InstanceType: t3.micro
         MaxCount: 1
@@ -210,22 +210,22 @@ results:
       changed: true
       failed: false
       instance_ids:
-      - i-0b8f155ef6764c0cb
+      - i-08c52f8e3262456c7
       instances:
       - ami_launch_index: 0
         architecture: x86_64
         block_device_mappings:
         - device_name: /dev/sda1
           ebs:
-            attach_time: '2026-11-28T12:22:06+00:00'
+            attach_time: '2026-11-28T13:55:30+00:00'
             delete_on_termination: true
             ebs_card_index: 0
             status: attached
-            volume_id: vol-0aff5513d31d826cb
+            volume_id: vol-06e62828922f4eb37
         boot_mode: uefi-preferred
         capacity_reservation_specification:
           capacity_reservation_preference: open
-        client_token: df789d2bc14a413f89ffd390fdbb7f31
+        client_token: 8f3e90ed798240f399208b4a53288689
         cpu_options:
           core_count: 1
           threads_per_core: 2
@@ -238,9 +238,9 @@ results:
           configured: false
         hypervisor: xen
         image_id: ami-0055977a6e828a4f4
-        instance_id: i-0b8f155ef6764c0cb
+        instance_id: i-08c52f8e3262456c7
         instance_type: t3.micro
-        launch_time: '2026-11-28T12:22:05+00:00'
+        launch_time: '2026-11-28T13:55:29+00:00'
         maintenance_options:
           auto_recovery: default
           reboot_migration: default
@@ -256,11 +256,11 @@ results:
         network_interfaces:
         - association:
             ip_owner_id: amazon
-            public_dns_name: ec2-34-228-215-68.compute-1.amazonaws.com
-            public_ip: 34.228.215.68
+            public_dns_name: ec2-98-83-7-161.compute-1.amazonaws.com
+            public_ip: 98.83.7.161
           attachment:
-            attach_time: '2026-11-28T12:22:05+00:00'
-            attachment_id: eni-attach-0d074ef991067cb76
+            attach_time: '2026-11-28T13:55:29+00:00'
+            attachment_id: eni-attach-0302d32323e82e85b
             delete_on_termination: true
             device_index: 0
             network_card_index: 0
@@ -273,21 +273,21 @@ results:
             group_name: roboshop-common
           interface_type: interface
           ipv6_addresses: []
-          mac_address: 0e:ff:d3:29:3b:41
-          network_interface_id: eni-07ac50e80d531b019
+          mac_address: 0e:ff:d1:14:55:73
+          network_interface_id: eni-0790b6c52640ec7b7
           operator:
             managed: false
           owner_id: '266735826684'
-          private_dns_name: ip-172-31-45-27.ec2.internal
-          private_ip_address: 172.31.45.27
+          private_dns_name: ip-172-31-40-77.ec2.internal
+          private_ip_address: 172.31.40.77
           private_ip_addresses:
           - association:
               ip_owner_id: amazon
-              public_dns_name: ec2-34-228-215-68.compute-1.amazonaws.com
-              public_ip: 34.228.215.68
+              public_dns_name: ec2-98-83-7-161.compute-1.amazonaws.com
+              public_ip: 98.83.7.161
             primary: true
-            private_dns_name: ip-172-31-45-27.ec2.internal
-            private_ip_address: 172.31.45.27
+            private_dns_name: ip-172-31-40-77.ec2.internal
+            private_ip_address: 172.31.40.77
           source_dest_check: true
           status: in-use
           subnet_id: subnet-0c1250daf9bf40538
@@ -303,15 +303,15 @@ results:
           group_name: ''
           tenancy: default
         platform_details: Red Hat Enterprise Linux
-        private_dns_name: ip-172-31-45-27.ec2.internal
+        private_dns_name: ip-172-31-40-77.ec2.internal
         private_dns_name_options:
           enable_resource_name_dns_a_record: false
           enable_resource_name_dns_aaaa_record: false
           hostname_type: ip-name
-        private_ip_address: 172.31.45.27
+        private_ip_address: 172.31.40.77
         product_codes: []
-        public_dns_name: ec2-34-228-215-68.compute-1.amazonaws.com
-        public_ip_address: 34.228.215.68
+        public_dns_name: ec2-98-83-7-161.compute-1.amazonaws.com
+        public_ip_address: 98.83.7.161
         root_device_name: /dev/sda1
         root_device_type: ebs
         secondary_interfaces: []
@@ -329,7 +329,7 @@ results:
         tags:
           Name: roboshop- redis
         usage_operation: RunInstances:0010
-        usage_operation_update_time: '2026-11-28T12:22:05+00:00'
+        usage_operation_update_time: '2026-11-28T13:55:29+00:00'
         virtualization_type: hvm
         vpc_id: vpc-0686abb94a6a9bec1
       invocation:
@@ -393,7 +393,7 @@ results:
       item: redis
       spec:
         BlockDeviceMappings: []
-        ClientToken: df789d2bc14a413f89ffd390fdbb7f31
+        ClientToken: 8f3e90ed798240f399208b4a53288689
         ImageId: ami-0055977a6e828a4f4
         InstanceType: t3.micro
         MaxCount: 1
@@ -417,22 +417,22 @@ results:
       changed: true
       failed: false
       instance_ids:
-      - i-09971e789528d35ce
+      - i-041c085077867ccc1
       instances:
       - ami_launch_index: 0
         architecture: x86_64
         block_device_mappings:
         - device_name: /dev/sda1
           ebs:
-            attach_time: '2026-11-28T12:22:25+00:00'
+            attach_time: '2026-11-28T13:55:49+00:00'
             delete_on_termination: true
             ebs_card_index: 0
             status: attached
-            volume_id: vol-048d75bc5d0447141
+            volume_id: vol-0c0d13b80f6e95d7a
         boot_mode: uefi-preferred
         capacity_reservation_specification:
           capacity_reservation_preference: open
-        client_token: 37cc38cc663d46468bca1b94ba11c6d5
+        client_token: 456a21f1197e44ca81efdc742923dbc2
         cpu_options:
           core_count: 1
           threads_per_core: 2
@@ -445,9 +445,9 @@ results:
           configured: false
         hypervisor: xen
         image_id: ami-0055977a6e828a4f4
-        instance_id: i-09971e789528d35ce
+        instance_id: i-041c085077867ccc1
         instance_type: t3.micro
-        launch_time: '2026-11-28T12:22:24+00:00'
+        launch_time: '2026-11-28T13:55:48+00:00'
         maintenance_options:
           auto_recovery: default
           reboot_migration: default
@@ -463,11 +463,11 @@ results:
         network_interfaces:
         - association:
             ip_owner_id: amazon
-            public_dns_name: ec2-52-91-68-192.compute-1.amazonaws.com
-            public_ip: 52.91.68.192
+            public_dns_name: ec2-18-212-155-165.compute-1.amazonaws.com
+            public_ip: 18.212.155.165
           attachment:
-            attach_time: '2026-11-28T12:22:24+00:00'
-            attachment_id: eni-attach-0803c71b0fa41190e
+            attach_time: '2026-11-28T13:55:48+00:00'
+            attachment_id: eni-attach-05cbb0ac6213a1841
             delete_on_termination: true
             device_index: 0
             network_card_index: 0
@@ -480,21 +480,21 @@ results:
             group_name: roboshop-common
           interface_type: interface
           ipv6_addresses: []
-          mac_address: 0e:ff:d5:38:3b:ff
-          network_interface_id: eni-0ea926a3b4c33dc77
+          mac_address: 0e:ff:de:ab:b0:a9
+          network_interface_id: eni-0f9db9011e49f58e7
           operator:
             managed: false
           owner_id: '266735826684'
-          private_dns_name: ip-172-31-38-85.ec2.internal
-          private_ip_address: 172.31.38.85
+          private_dns_name: ip-172-31-39-37.ec2.internal
+          private_ip_address: 172.31.39.37
           private_ip_addresses:
           - association:
               ip_owner_id: amazon
-              public_dns_name: ec2-52-91-68-192.compute-1.amazonaws.com
-              public_ip: 52.91.68.192
+              public_dns_name: ec2-18-212-155-165.compute-1.amazonaws.com
+              public_ip: 18.212.155.165
             primary: true
-            private_dns_name: ip-172-31-38-85.ec2.internal
-            private_ip_address: 172.31.38.85
+            private_dns_name: ip-172-31-39-37.ec2.internal
+            private_ip_address: 172.31.39.37
           source_dest_check: true
           status: in-use
           subnet_id: subnet-0c1250daf9bf40538
@@ -510,15 +510,15 @@ results:
           group_name: ''
           tenancy: default
         platform_details: Red Hat Enterprise Linux
-        private_dns_name: ip-172-31-38-85.ec2.internal
+        private_dns_name: ip-172-31-39-37.ec2.internal
         private_dns_name_options:
           enable_resource_name_dns_a_record: false
           enable_resource_name_dns_aaaa_record: false
           hostname_type: ip-name
-        private_ip_address: 172.31.38.85
+        private_ip_address: 172.31.39.37
         product_codes: []
-        public_dns_name: ec2-52-91-68-192.compute-1.amazonaws.com
-        public_ip_address: 52.91.68.192
+        public_dns_name: ec2-18-212-155-165.compute-1.amazonaws.com
+        public_ip_address: 18.212.155.165
         root_device_name: /dev/sda1
         root_device_type: ebs
         secondary_interfaces: []
@@ -536,7 +536,7 @@ results:
         tags:
           Name: roboshop- mysql
         usage_operation: RunInstances:0010
-        usage_operation_update_time: '2026-11-28T12:22:24+00:00'
+        usage_operation_update_time: '2026-11-28T13:55:48+00:00'
         virtualization_type: hvm
         vpc_id: vpc-0686abb94a6a9bec1
       invocation:
@@ -600,7 +600,7 @@ results:
       item: mysql
       spec:
         BlockDeviceMappings: []
-        ClientToken: 37cc38cc663d46468bca1b94ba11c6d5
+        ClientToken: 456a21f1197e44ca81efdc742923dbc2
         ImageId: ami-0055977a6e828a4f4
         InstanceType: t3.micro
         MaxCount: 1
@@ -624,22 +624,22 @@ results:
       changed: true
       failed: false
       instance_ids:
-      - i-0ae39a5c375e7eded
+      - i-04cdecdea9d726b38
       instances:
       - ami_launch_index: 0
         architecture: x86_64
         block_device_mappings:
         - device_name: /dev/sda1
           ebs:
-            attach_time: '2026-11-28T12:22:43+00:00'
+            attach_time: '2026-11-28T13:56:07+00:00'
             delete_on_termination: true
             ebs_card_index: 0
             status: attached
-            volume_id: vol-0fac18cfacabbacc7
+            volume_id: vol-02efa56aed4300ec6
         boot_mode: uefi-preferred
         capacity_reservation_specification:
           capacity_reservation_preference: open
-        client_token: 288c615cfeeb48598e4c9c7df69b3b0e
+        client_token: 2c5b11e05098478993862219b89db960
         cpu_options:
           core_count: 1
           threads_per_core: 2
@@ -652,9 +652,9 @@ results:
           configured: false
         hypervisor: xen
         image_id: ami-0055977a6e828a4f4
-        instance_id: i-0ae39a5c375e7eded
+        instance_id: i-04cdecdea9d726b38
         instance_type: t3.micro
-        launch_time: '2026-11-28T12:22:42+00:00'
+        launch_time: '2026-11-28T13:56:06+00:00'
         maintenance_options:
           auto_recovery: default
           reboot_migration: default
@@ -670,11 +670,11 @@ results:
         network_interfaces:
         - association:
             ip_owner_id: amazon
-            public_dns_name: ec2-54-210-5-156.compute-1.amazonaws.com
-            public_ip: 54.210.5.156
+            public_dns_name: ec2-34-207-175-202.compute-1.amazonaws.com
+            public_ip: 34.207.175.202
           attachment:
-            attach_time: '2026-11-28T12:22:42+00:00'
-            attachment_id: eni-attach-01574f0d97f930e48
+            attach_time: '2026-11-28T13:56:06+00:00'
+            attachment_id: eni-attach-0da14f4a7d306d476
             delete_on_termination: true
             device_index: 0
             network_card_index: 0
@@ -687,21 +687,21 @@ results:
             group_name: roboshop-common
           interface_type: interface
           ipv6_addresses: []
-          mac_address: 0e:ff:df:21:5d:8b
-          network_interface_id: eni-0d4a974030061edce
+          mac_address: 0e:ff:c3:76:f6:bf
+          network_interface_id: eni-0ee8f0a9d47173729
           operator:
             managed: false
           owner_id: '266735826684'
-          private_dns_name: ip-172-31-36-5.ec2.internal
-          private_ip_address: 172.31.36.5
+          private_dns_name: ip-172-31-40-135.ec2.internal
+          private_ip_address: 172.31.40.135
           private_ip_addresses:
           - association:
               ip_owner_id: amazon
-              public_dns_name: ec2-54-210-5-156.compute-1.amazonaws.com
-              public_ip: 54.210.5.156
+              public_dns_name: ec2-34-207-175-202.compute-1.amazonaws.com
+              public_ip: 34.207.175.202
             primary: true
-            private_dns_name: ip-172-31-36-5.ec2.internal
-            private_ip_address: 172.31.36.5
+            private_dns_name: ip-172-31-40-135.ec2.internal
+            private_ip_address: 172.31.40.135
           source_dest_check: true
           status: in-use
           subnet_id: subnet-0c1250daf9bf40538
@@ -717,15 +717,15 @@ results:
           group_name: ''
           tenancy: default
         platform_details: Red Hat Enterprise Linux
-        private_dns_name: ip-172-31-36-5.ec2.internal
+        private_dns_name: ip-172-31-40-135.ec2.internal
         private_dns_name_options:
           enable_resource_name_dns_a_record: false
           enable_resource_name_dns_aaaa_record: false
           hostname_type: ip-name
-        private_ip_address: 172.31.36.5
+        private_ip_address: 172.31.40.135
         product_codes: []
-        public_dns_name: ec2-54-210-5-156.compute-1.amazonaws.com
-        public_ip_address: 54.210.5.156
+        public_dns_name: ec2-34-207-175-202.compute-1.amazonaws.com
+        public_ip_address: 34.207.175.202
         root_device_name: /dev/sda1
         root_device_type: ebs
         secondary_interfaces: []
@@ -743,7 +743,7 @@ results:
         tags:
           Name: roboshop- rabbitmq
         usage_operation: RunInstances:0010
-        usage_operation_update_time: '2026-11-28T12:22:42+00:00'
+        usage_operation_update_time: '2026-11-28T13:56:06+00:00'
         virtualization_type: hvm
         vpc_id: vpc-0686abb94a6a9bec1
       invocation:
@@ -807,7 +807,7 @@ results:
       item: rabbitmq
       spec:
         BlockDeviceMappings: []
-        ClientToken: 288c615cfeeb48598e4c9c7df69b3b0e
+        ClientToken: 2c5b11e05098478993862219b89db960
         ImageId: ami-0055977a6e828a4f4
         InstanceType: t3.micro
         MaxCount: 1
