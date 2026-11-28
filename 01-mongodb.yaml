@@ -30,4 +30,4 @@
   - name: restart mongod
     service:
       name: mongod
-      state: restared
+      state: restarted
