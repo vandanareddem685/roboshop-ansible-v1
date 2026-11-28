@@ -16,7 +16,7 @@
       security_groups:
       - roboshop-common
       - "roboshop-{{ item }}"
-      region: us-east-2
+      region: us-east-1
 
     loop: "{{ instances }}"
     when: action == "create"
