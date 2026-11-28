@@ -18,5 +18,5 @@
       - "roboshop-{{ item }}"
       region: us-east-2
 
-    loops: "{{ instances }}"
+    loop: "{{ instances }}"
     when: action == "create"
