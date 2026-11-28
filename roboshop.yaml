@@ -17,7 +17,7 @@
       - roboshop-common
       - "roboshop-{{ item }}"
       region: us-east-1
-      register: ec2-output
+      
 
     loop: "{{ instances }}"
     when: action == "create"
