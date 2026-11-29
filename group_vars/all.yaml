@@ -1,3 +1,5 @@
 ansible_user: ec2-user
 ansible_password: DevOps321
 mongodb_host: mongodb.practicedaws92s.online
+redis_host: redis.practicedaws92s.online
+catalogue_host: catalogue.practicedaws92s.online
