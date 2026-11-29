@@ -17,7 +17,7 @@
 
   - name: print the output
     debug:
-      msg: {{ java25 }}
+      msg: "{{ java25 }}"
 
   - name: set java 25 as default
     command: alternatives --set java {{ java25.stdout }}
