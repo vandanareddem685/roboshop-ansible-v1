@@ -1,0 +1,18 @@
+- name: configure mysql
+  hosts: mysql
+  become: yes
+  tasks:
+  - name: enable mysql 8.4
+    command: dnf module enable mysql:8.4 -y
+
+  - name: install mysql
+    package:
+      name: mysql-server
+      state: present
+
+  - name: enable and start mysql
+    service:
+      name: mysqld
+      state: started
+      enabled: yes
+  
