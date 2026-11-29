@@ -79,5 +79,16 @@
     shell: mongosh --host "{{ mongodb_host }}" </app/db/master-data.js
     when: product_count.stdout | int == 0
 
+  - name: daemon reload
+    ansible.builtin.systemd_service:
+      daemon_reload: true
+
+  - name: enable and restart catalogue
+    service: 
+      name: catalogue
+      state: restarted
+      enabled: yes
+
+
 
 
