@@ -66,5 +66,14 @@
     package:
       name: mongodb-mongosh
       state: present
-      
+
+  - name: check whether the prodcuts are already loaded
+    command: mongosh --host "{{ mongodb_host }}" --quiet --eval 'db.getSiblingDB("catalogue").products.countDocuments()'
+    register: product_count
+
+  - name: print the product count
+    debug:
+      msg: "{{ product_count }}"
+
+
 
