@@ -4,29 +4,30 @@
   tasks:
   - name: enable maven 3.9
     command: dnf module enable maven:3.9 -y
-  - name: install maven and java
-    package:
+
+  - name: install maven and java25
+    dnf:
       name:
-      - maven 
+      - maven
       - java-25-openjdk-devel
-      - maven-openjdk25
+      - maven-openjdk25 # installing this so that we no need to set JAVA_HOME again
       - mysql
       state: present
 
-  # - name: find java 25
-  #   shell:  readlink -f  $(ls  /usr/lib/jvm/java-25-openjdk*/bin/java | head -1)
+  # - name: find java25 path
+  #   shell: readlink -f $(ls /usr/lib/jvm/java-25-openjdk*/bin/java | head -1)
   #   register: java25
 
   # - name: print the output
   #   debug:
   #     msg: "{{ java25 }}"
 
-  # - name: set java 25 as default
+  # - name: make java25 as default
   #   command: alternatives --set java {{ java25.stdout }}
 
-  # - name: set java_home
+  # - name: set JAVA_HOME
   #   copy:
-  #     content: "export JAVA_HOME = {{ java25.stdout | dirname | dirname }}"
+  #     content: "export JAVA_HOME={{ java25.stdout | dirname | dirname  }}"
   #     dest: /etc/profile.d/java.sh
 
   - name: create roboshop system user
@@ -64,63 +65,63 @@
       dest: /app
       remote_src: yes
 
-
-  - name: maven version without JAVA_HOME
+  - name: mvn version without JAVA_HOME
     command: mvn --version
     args:
       chdir: /app
     register: mvn_default
 
-  - name: print maven version iwthout JAVA_HOME
+  - name: print mvn version without JAVA_HOME
     debug:
-      msg: "{{ mvn_default }}"
+      msg: "{{ mvn_default.stdout_lines }}"
 
-  - name: building shipping
+  - name: build shipping
     command: mvn clean package
     args:
-      chdir: /app
+     chdir: /app
+    # environment:
+    #   JAVA_HOME: "{{ java25.stdout | dirname | dirname  }}"
 
   - name: move shipping jar file
     command: mv target/shipping.jar shipping.jar
     args:
-      chdir: /app
+     chdir: /app
 
-
-  - name: check whether the cities data loaded or not
-    command: mysql -h " {{ mysql_host }}" -u root -p {{ mysql_root_password }} -N -B -e "SELECT COUNT(*) FROM cities.cities;"
+  - name: check cities data exist or not
+    command: mysql -h "{{ mysql_host }}" -u root -p{{ mysql_root_password }} -N -B -e "SELECT COUNT(*) FROM cities.cities;"
     register: cities_count
     ignore_errors: true
-    tags: 
+    tags:
     - mysql
 
   - name: print cities_count
     debug:
       msg: "{{ cities_count }}"
-    tags: 
+    tags:
     - mysql
 
   - name: load cities data into mysql
     shell: mysql -h "{{ mysql_host }}" -u root -p{{ mysql_root_password }} < /app/db/master-data.sql
     when: cities_count.rc != 0 or cities_count.stdout | int == 0
-    tags: 
+    tags:
     - mysql
 
   - name: create app user in mysql
     shell: mysql -h "{{ mysql_host }}" -u root -p{{ mysql_root_password }} < /app/db/app-user.sql
-    tags: 
+    tags:
     - mysql
 
-  - name: copy system service
+  - name: copy shipping service
     template:
       src: shipping.service.j2
       dest: /etc/systemd/system/shipping.service
 
-  - name: daemon_reload
+  - name: daemon reload
     systemd_service:
       daemon_reload: true
 
-  - name: enable and restrat service
+  - name: start and enable shipping
     service:
       name: shipping
       state: restarted
-      enables: yes
+      enabled: yes
