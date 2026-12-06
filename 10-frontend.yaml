@@ -1,0 +1,31 @@
+- name: configre frontend server
+  hosts: frontend
+  become: yes
+  tasks:
+  - name: enable nginc 1.26
+    command: dnf module enable nginx:1.26 -y
+
+  - name: install nginx
+    dnf:
+      name: nginx
+      state: present
+
+  - name: enable ans start nginx
+    service:
+      name: nginx
+      state: started
+      enables: yes
+
+  - name: find teh files inside teh directory
+    ansible.builtin.find:
+      paths: /usr/share/nginx/html
+      recurse: true
+      hidden : true
+      file_type: any
+    register: directory_contents
+
+  - name: print the directory countDocuments
+    debug:
+      msg: "{{ directory_contents }}"
+
+    
