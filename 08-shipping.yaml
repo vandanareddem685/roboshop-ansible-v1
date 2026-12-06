@@ -14,22 +14,6 @@
       - mysql
       state: present
 
-  # - name: find java25 path
-  #   shell: readlink -f $(ls /usr/lib/jvm/java-25-openjdk*/bin/java | head -1)
-  #   register: java25
-
-  # - name: print the output
-  #   debug:
-  #     msg: "{{ java25 }}"
-
-  # - name: make java25 as default
-  #   command: alternatives --set java {{ java25.stdout }}
-
-  # - name: set JAVA_HOME
-  #   copy:
-  #     content: "export JAVA_HOME={{ java25.stdout | dirname | dirname  }}"
-  #     dest: /etc/profile.d/java.sh
-
   - name: create roboshop system user
     user:
       name: roboshop
@@ -91,14 +75,12 @@
     command: mysql -h "{{ mysql_host }}" -u root -p{{ mysql_root_password }} -N -B -e "SELECT COUNT(*) FROM cities.cities;"
     register: cities_count
     ignore_errors: true
-    tags:
-    - mysql
+
 
   - name: print cities_count
     debug:
       msg: "{{ cities_count }}"
-    tags:
-    - mysql
+
 
   - name: load cities data into mysql
     shell: mysql -h "{{ mysql_host }}" -u root -p{{ mysql_root_password }} < /app/db/master-data.sql
