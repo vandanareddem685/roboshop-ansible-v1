@@ -5,3 +5,7 @@ redis_host: redis.practicedaws92s.online
 catalogue_host: catalogue.practicedaws92s.online
 mysql_host: mysql.practicedaws92s.online
 mysql_root_password: Roboshop@1
+user_host: user.practicedaws92s.online
+cart_host: cart.practicedaws92s.online
+shipping_db_user: shipping
+shipping_db_password: RoboShop@1
