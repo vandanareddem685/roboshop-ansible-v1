@@ -65,7 +65,4 @@
     args:
      chdir: /app
 
-  - name: move shipping jar file
-    command: mv target/shipping.jar shipping.jar
-    args:
-     chdir: /app
+ 
