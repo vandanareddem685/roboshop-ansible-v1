@@ -3,3 +3,5 @@ ansible_password: DevOps321
 mongodb_host: mongodb.practicedaws92s.online
 redis_host: redis.practicedaws92s.online
 catalogue_host: catalogue.practicedaws92s.online
+mysql_host: mysql.practicedaws92s.online
+mysql_root_password: Roboshop@1
