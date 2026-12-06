@@ -69,16 +69,3 @@
     command: mv target/shipping.jar shipping.jar
     args:
      chdir: /app
-
-  - name: check cities data exist or not
-    command: mysql -h "{{ mysql_host }}" -u root -p{{ mysql_root_password }} -N -B -e "SELECT COUNT(*) FROM cities.cities;"
-    register: cities_count
-    ignore_errors: true
-    tags:
-    - mysql
-
-  - name: print cities_count
-    debug:
-      msg: "{{ cities_count }}"
-    tags:
-    - mysql
