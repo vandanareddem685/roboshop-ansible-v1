@@ -65,4 +65,20 @@
     args:
      chdir: /app
 
+  - name: move shipping jar file
+    command: mv target/shipping.jar shipping.jar
+    args:
+     chdir: /app
+
+  - name: check cities data exists or not
+    command: mysql -h "{{ mysql_host }}" -u root -p"{{ mysql_root_password }}" -N -B -e "SELECT COUNT(*) FROM cities.cities;"
+    register: cities_count
+
+  - name: print cities count
+    debug:
+      msg: "{{ cities_count }}"
+
+
+
+
  
