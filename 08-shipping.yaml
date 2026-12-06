@@ -73,7 +73,7 @@
 
   - name: print maven version iwthout JAVA_HOME
     debug:
-      msg: "{{ mvn_default }}""
+      msg: "{{ mvn_default }}"
 
   - name: building shipping
     command: mvn clean package
